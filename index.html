@@ -60,7 +60,7 @@
 			</a>
 		</div>
 		<div class="meta-line">
-			<span>Version 0.10.9</span>
+			<span>Version 0.11.0</span>
 			<span>Free and open source (GPL-3.0)</span>
 			<span>Built for WoW: Forever only</span>
 			<span>No required dependencies</span>
@@ -118,14 +118,16 @@
 		<div class="new-box">
 			<div class="new-text">
 				<p class="eyebrow">Latest release</p>
-				<h2 id="new-title">New in 0.10.7 <span class="badge">CURRENT</span></h2>
-				<p class="new-intro">What's arrived in 0.10.7.</p>
+				<h2 id="new-title">New in 0.11.0 <span class="badge">CURRENT</span></h2>
+				<p class="new-intro">What's arrived in 0.11.0.</p>
 				<ul class="new-list">
-					<li><strong>Skill ups in the queue:</strong> each queued recipe shows its skill up color and chance, and "+3" for the skill ups its crafts should give, worked out top to bottom as your skill rises. The status line shows where the queue takes each profession, and a row's tooltip says when the recipe turns its next color.</li>
-					<li><strong>Sort by sale price:</strong> with Auctionator, sort the recipe list by what a craft's items sell for at the auction house, whatever the reagents cost.</li>
-					<li><strong>Buy List asks first:</strong> the Buy List button on a vendor's window lists what it will buy and the total, and buys on OK. You can turn the question off.</li>
-					<li><strong>Holiday sources:</strong> recipe tooltips name the holiday a vendor or quest is only there for, such as Fariel Starsong's Lunar Festival quests or the Feast of Winter Veil vendors, and Recipe Scout leaves them out until the holiday starts.</li>
-					<li><strong>And more:</strong> <kbd>Shift</kbd>-click searches TradeSkillMaster's auction tab, Find a Trainer skips trainers who don't teach your rank, drop-down menus have a shadow, and fixes.</li>
+					<li><strong>Leveling guides:</strong> the Skill Up Route works out a leveling route for your own character, no other addon needed: the cheapest at your prices, the most profit or the fewest crafts, with the tools you need first. Also for a profession you haven't learned yet, or one of your other characters'.</li>
+					<li><strong>A whole rank in one trip:</strong> Queue to Skill N puts a whole rank on the Crafting Queue, so the Shopping List and Transfer Planner cover it at once.</li>
+					<li><strong>The Forever skin:</strong> a new skin drawn with the game's own art, Animated Skill Bars, and an EllesmereUI skin that matches EllesmereUI 10.</li>
+					<li><strong>Disenchant from the mailbox:</strong> Disenchanting Mode lists the gear waiting in your mailbox, and Collect All takes it into your bags.</li>
+					<li><strong>Smarter shopping:</strong> the Shopping List opens beside the auction house, can list just this character's needs, and uses a vendor's price when it beats the auction house. The neutral auction house no longer changes your costs.</li>
+					<li><strong>Find the right recipe:</strong> a skill up strip under each recipe, drop chances, recipe drops on creature tooltips, right-click waypoints everywhere and grouped filters.</li>
+					<li><strong>And more:</strong> Materials You Hold Cost Nothing, Hide Skill Ups at 300, cooldowns no longer jump to 49 days, newer game data, and many fixes.</li>
 				</ul>
 				<a class="btn" href="changelog.html">Read the full changelog</a>
 			</div>
@@ -352,7 +354,7 @@
 						<li><strong>Quick buttons:</strong> a little bar for your windows and professions, usable without the main window, each with a count of what's waiting. Drag it anywhere, in rows or columns growing from any corner.</li>
 						<li><strong>Keys for everything:</strong> bind a key to any window, Disenchanting Mode or each of your professions, even with the bar hidden. Hover a button and press a key to bind it (<code>/pf bind</code>).</li>
 						<li><strong>Recipe Search:</strong> any recipe in the game, by name or by reagent, and which of your characters know it.</li>
-						<li><strong>Skill Up Route</strong> with SkillUp Forever: your leveling route, step by step.</li>
+						<li><strong>Skill Up Route:</strong> your leveling route, worked out for your character, step by step.</li>
 						<li><strong>Tidy windows:</strong> side windows share a row of buttons, dock beside the main window (or the mailbox or bank), and always stay on screen. With six or more footer cells, the footer takes two rows.</li>
 					</ul>
 				</div>
@@ -360,6 +362,14 @@
 		</div>
 
 		<div class="features features-tail">
+			<article class="feature">
+				<h3>Leveling guides</h3>
+				<ul>
+					<li>The Skill Up Route works out how to level each profession from the recipes you know, the ones trainers teach and vendors sell, and the parts worth making on the way.</li>
+					<li><strong>Your goal:</strong> the cheapest route at your Auctionator prices, the most profit after selling what you make, or the fewest crafts. Tools you lack come first.</li>
+					<li><strong>Queue to Skill N</strong> puts a whole rank on the Crafting Queue, so the Shopping List and Transfer Planner cover it in one trip.</li>
+				</ul>
+			</article>
 			<article class="feature">
 				<h3>One-Click Fishing</h3>
 				<ul>
@@ -388,7 +398,7 @@
 			<article class="feature">
 				<h3>Look and feel</h3>
 				<ul>
-					<li><strong>Five skins:</strong> Modern Dark, Blackout, Classic and Minimal, plus EllesmereUI when it's installed.</li>
+					<li><strong>Six skins:</strong> Forever (the game's own art), Modern Dark, Blackout, Classic and Minimal, plus EllesmereUI when it's installed. Animated Skill Bars fill the bars with the game's profession art.</li>
 					<li><strong>Make it yours:</strong> font (the game's own for your language by default), size, scale, opacity and accent color. Your Professions keybind and the micro-menu button open this window.</li>
 				</ul>
 			</article>
@@ -407,7 +417,6 @@
 			<div class="integration"><h3>Syndicator</h3><p>Your bank and your other characters' bags, bank and mail.</p></div>
 			<div class="integration"><h3>Questie / QuestieDB</h3><p>More vendor, trainer and banker locations.</p></div>
 			<div class="integration"><h3>Polestar or TomTom</h3><p>Waypoints and the arrow. Polestar also prints multi-step routes.</p></div>
-			<div class="integration"><h3>SkillUp Forever</h3><p>The Skill Up Route window, footer cell and quick button.</p></div>
 			<div class="integration"><h3>EllesmereUI</h3><p>An EllesmereUI skin, and docking beside its bank window.</p></div>
 		</div>
 	</div>
@@ -461,7 +470,7 @@
 							<tr><td><code>/pf track shop</code></td><td>Show or hide the shopping list on screen</td></tr>
 							<tr><td><code>/pf recipe</code>, <code>/pf reagent</code></td><td>Recipe Search by name or by reagent</td></tr>
 							<tr><td><code>/pf de</code></td><td>Disenchanting Mode</td></tr>
-							<tr><td><code>/pf route</code></td><td>Skill Up Route (with SkillUp Forever)</td></tr>
+							<tr><td><code>/pf route</code></td><td>Skill Up Route</td></tr>
 							<tr><td><code>/pf bind</code></td><td>Bind keys to the quick buttons</td></tr>
 							<tr><td><code>/pf swapback</code></td><td>Put your normal gear back on after fishing</td></tr>
 							<tr><td><code>/pf whatsnew</code></td><td>What's new in this version</td></tr>
