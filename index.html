@@ -60,7 +60,7 @@
 			</a>
 		</div>
 		<div class="meta-line">
-			<span>Version 0.11.0</span>
+			<span>Version 0.11.1</span>
 			<span>Free and open source (GPL-3.0)</span>
 			<span>Built for WoW: Forever only</span>
 			<span>No required dependencies</span>
@@ -115,26 +115,20 @@
 <!-- What's new -->
 <section id="new" aria-labelledby="new-title">
 	<div class="wrap">
-		<div class="new-box">
+		<div class="new-box no-shot">
 			<div class="new-text">
 				<p class="eyebrow">Latest release</p>
-				<h2 id="new-title">New in 0.11.0 <span class="badge">CURRENT</span></h2>
-				<p class="new-intro">What's arrived in 0.11.0.</p>
+				<h2 id="new-title">New in 0.11.1 <span class="badge">CURRENT</span></h2>
+				<p class="new-intro">What's arrived in 0.11.1.</p>
 				<ul class="new-list">
-					<li><strong>Leveling guides:</strong> the Skill Up Route works out a leveling route for your own character, no other addon needed: the cheapest at your prices, the most profit or the fewest crafts, with the tools you need first. Also for a profession you haven't learned yet, or one of your other characters'.</li>
-					<li><strong>A whole rank in one trip:</strong> Queue to Skill N puts a whole rank on the Crafting Queue, so the Shopping List and Transfer Planner cover it at once.</li>
-					<li><strong>The Forever skin:</strong> a new skin drawn with the game's own art, Animated Skill Bars, and an EllesmereUI skin that matches EllesmereUI 10.</li>
-					<li><strong>Disenchant from the mailbox:</strong> Disenchanting Mode lists the gear waiting in your mailbox, and Collect All takes it into your bags.</li>
-					<li><strong>Smarter shopping:</strong> the Shopping List opens beside the auction house, can list just this character's needs, and uses a vendor's price when it beats the auction house. The neutral auction house no longer changes your costs.</li>
-					<li><strong>Find the right recipe:</strong> a skill up strip under each recipe, drop chances, recipe drops on creature tooltips, right-click waypoints everywhere and grouped filters.</li>
-					<li><strong>And more:</strong> Materials You Hold Cost Nothing, Hide Skill Ups at 300, cooldowns no longer jump to 49 days, newer game data, and many fixes.</li>
+					<li><strong>Writs are delivered once:</strong> after Forever's hotfix each character can deliver a writ only once. Crates and Writs remembers what each character has delivered, hides those writs, and shows the new reputation, coin and level needed.</li>
+					<li><strong>Your disenchant results, listed:</strong> Disenchanting Mode has two new views. Seen Results sets what you really got beside the expected chances, in red where they disagree; Log lists every disenchant.</li>
+					<li><strong>A steadier Skill Up Route:</strong> its steps are kept once you act on it, it counts training costs, shows totals to every rank, and you can skip a recipe with Alt-click.</li>
+					<li><strong>WaypointUI:</strong> waypoints can go to WaypointUI as well as Polestar and TomTom, to the nearest vendor or trainer first.</li>
+					<li><strong>And more:</strong> cooldowns right after a computer restart, the Fishing gear set's off hand, newer game data, and other fixes.</li>
 				</ul>
 				<a class="btn" href="changelog.html">Read the full changelog</a>
 			</div>
-			<figure class="shot new-shot">
-				<a href="assets/screenshots/whats-new.png" class="zoom"><img src="assets/screenshots/whats-new.png" alt="The What's New window in game for version 0.11.0: Leveling Guides, A Whole Rank in One Trip, The Forever Skin, Disenchant From the Mailbox, Just This Character's Shopping, Costs You Can Trust, Find the Right Recipe, Recipe Scout Points the Way, and more." width="884" height="1472" loading="lazy"></a>
-				<figcaption>0.11.0's What's New: leveling guides and more</figcaption>
-			</figure>
 		</div>
 	</div>
 </section>
@@ -299,6 +293,7 @@
 						<li><strong>Disenchanting Mode</strong> lists every piece of gear you could disenchant, in your bags, your bank and on your alts, with search, sort, groups and filters (quality, bank items, set pieces, only what's worth it).</li>
 						<li><strong>What it's worth:</strong> possible results with their chances, and the value vendored, disenchanted and on the auction house, with the best choice highlighted. Auction only wins when it beats the others by more than the listing deposit.</li>
 						<li><strong>Tooltip advice</strong> on every weapon and armor piece, plus your own recorded results next to the expected odds.</li>
+						<li><strong>Seen Results and Log:</strong> everything your disenchants gave, by kind of item, beside the expected chances and amounts, and a log of each disenchant.</li>
 						<li><strong>Gear on an alt?</strong> Add it to the transfer plan and they're asked to send it. <strong>No Enchanting here?</strong> See what to send your main enchanter.</li>
 					</ul>
 					<figure class="shot shot-inline">
@@ -322,6 +317,7 @@
 						<li><strong>Queue, Shop, Fill and Waypoint</strong> on every row, and a box for how many to fill when you hold several of a crate.</li>
 						<li><strong>Buy Crates</strong> and <strong>Buy Writs</strong> show what one bought at the auction house would cost once filled; Shop adds it to the shopping list.</li>
 						<li>Crate and writ tooltips show the same pay and fill costs, including what your alts can send.</li>
+						<li>A writ can be delivered only once: the ones each character has delivered are remembered and hidden.</li>
 					</ul>
 					<figure class="shot shot-inline">
 						<a href="assets/screenshots/crate-tooltip.png" class="zoom"><img src="assets/screenshots/crate-tooltip.png" alt="A Waylaid Crate: Expert Curiosities tooltip showing that it pays 15 Favor, the cost of each bundle that fills it with what alts can send and what to buy, and the cheapest fill per Favor." width="618" height="488" loading="lazy"></a>
@@ -415,7 +411,7 @@
 			<article class="feature">
 				<h3>Navigation</h3>
 				<ul>
-					<li>Waypoints through Polestar or TomTom to vendors, trainers and bankers, with trainers for 465 recipes and vendors for 725 built in, Forever's own included. No Questie needed, in any game language.</li>
+					<li>Waypoints through Polestar, WaypointUI or TomTom to vendors, trainers and bankers, with trainers for 465 recipes and vendors for 725 built in, Forever's own included. No Questie needed, in any game language.</li>
 					<li>Quest givers for 103 quest recipes, and where recipes drop, with waypoints to the giver, the drop or the dungeon's entrance. Holiday vendors and quests say which holiday they're for.</li>
 					<li><strong>It learns:</strong> trainers, vendors and bankers you visit are remembered, so it gets better as you play.</li>
 				</ul>
@@ -434,7 +430,7 @@
 			<div class="integration"><h3>Auctionator</h3><p>Prices and how old they are, crafting costs and profit, disenchant values, crate and writ costs, a synced shopping list, and a Search button for a recipe and its reagents.</p></div>
 			<div class="integration"><h3>Syndicator</h3><p>Your bank and your other characters' bags, bank and mail.</p></div>
 			<div class="integration"><h3>Questie / QuestieDB</h3><p>More vendor, trainer and banker locations.</p></div>
-			<div class="integration"><h3>Polestar or TomTom</h3><p>Waypoints and the arrow. Polestar also prints multi-step routes.</p></div>
+			<div class="integration"><h3>Polestar, WaypointUI or TomTom</h3><p>Waypoints and the arrow. Polestar also prints multi-step routes.</p></div>
 			<div class="integration"><h3>EllesmereUI</h3><p>An EllesmereUI skin, and docking beside its bank window.</p></div>
 		</div>
 	</div>
