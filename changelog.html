@@ -41,6 +41,7 @@
 		<h1 style="font-family: var(--font-head); font-size: clamp(2rem, 5vw, 2.8rem); margin: 0 0 14px;">Changelog</h1>
 		<p class="lead">Every release and what changed in it. Download it from <a href="https://www.curseforge.com/wow/addons/professionsforever">CurseForge</a> or <a href="https://github.com/ThreeLightsInTheDark/ProfessionsForever/releases">GitHub Releases</a>.</p>
 		<ul class="toc-versions">
+			<li><a href="#v0-11-3">0.11.3</a></li>
 			<li><a href="#v0-11-2">0.11.2</a></li>
 			<li><a href="#v0-11-1">0.11.1</a></li>
 			<li><a href="#v0-11-0">0.11.0</a></li>
@@ -59,7 +60,45 @@
 			<li><a href="#v0-9-2">0.9.2</a></li>
 			<li><a href="#v0-9-1">0.9.1</a></li>
 		</ul>
-<h2 id="v0-11-2">0.11.2 <span class="badge">LATEST</span></h2>
+<h2 id="v0-11-3">0.11.3 <span class="badge">LATEST</span></h2>
+<h3>Added</h3>
+<ul>
+<li><strong>Translations:</strong> non-blizzard strings in the addon are now translated for the German, French, Spanish, Italian, Brazilian Portuguese, Russian, Korean, Simplified Chinese and Traditional Chinese clients. It follows the game's language. The translations are machine-made: report wrong lines on Discord or GitHub.
+</li>
+<li><strong>More trainers and bankers built in:</strong> 20 more trainers, among them the Junior Mining, Herbalism and Skinning trainers of the starting areas, and 4 bankers were known only with Questie installed. They are now built in, from QuestieDB's data.
+</li>
+<li><strong>More trainers and vendors seen in game:</strong> 15 more trainers, among them the ten on Zephras Isle, the Blacksmithing and Herbalism trainers in Dalaran (Alard Schmied and Edward Egan), two Tailoring trainers in Ironforge and the Artisan Enchanter Kitta Firewind, and 37 more vendors. Dalaran's other trainers were visited again, so what each teaches is current.
+</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>Shopping List rows reworked:</strong> a row's clicks are now the same at all times. A click searches the auction house for the item, in Auctionator's Shopping tab when Auctionator is loaded, with how many are still to buy. A click on the Need number turns it into a box: type the new quantity and press Enter (zero removes the item, Escape cancels). Right-click opens a menu with Search the Auction House, Waypoint to Vendor, Change Quantity, Find Recipes and Remove. These replace Ctrl-click, Alt-click, the right-click waypoint and loading a row into the add box, which now only adds. In Crates and Writs, a click on a crate or writ searches the auction house the same way, in place of Ctrl-click.
+</li>
+<li><strong>Skill Up Route follows the profession you open:</strong> opening one of your professions now switches the Skill Up Route to it, where it stayed on the profession last picked (so Train Artisan under Tailoring could send you to an Enchanting trainer). The picker at the top still shows any other.
+</li>
+<li><strong>Waypoints from the Crafting Queue:</strong> right-click a queued recipe you haven't learned yet for a waypoint to where it is learned, as in the recipe list.
+</li>
+<li><strong>Trainer waypoints in any language:</strong> the trainers built in and the ones you recorded are now found by profession on a client in any language.
+</li>
+<li><strong>Questie is used for vendors only:</strong> trainers and bankers now come from the built-in data and the ones you have visited, so asking for one no longer searches Questie's database.
+</li>
+<li><strong>Game data:</strong> recipe, item and source data updated to the latest Forever build, forever-db, classic-db and QuestieDB.
+</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li><strong>Crafting Queue added thousands of leather crafts:</strong> short of leather, the queue added every leather conversion below it, down to Light Leather. It now adds one, and Leather Conversion Depth under Options, General, Crafting Queue sets how many.
+</li>
+<li><strong>Side windows ignored the window scale:</strong> the Crafting Queue, Shopping List, Transfer Planner and the other side windows stayed at full size whatever Scale was set to. They now have the main window's scale. A pinned one keeps its top left corner where you put it.
+</li>
+<li><strong>Developer leftovers in item suggestions:</strong> the item box still offered 18 items leftover from development, such as Voidstone (Deprecated) and Hidden Belt (DNT). They are gone.
+</li>
+<li><strong>Train Artisan waypoint from the Skill Up Route too early:</strong> clicking a rank you can't train yet (Train Artisan at 150 Tailoring) left out the trainers who ask for more skill than you have, so it went to a trainer who may not teach the rank. It now goes to the nearest trainer who teaches it.
+</li>
+<li><strong>Fishing trainer updates:</strong> Warg Deepwater in Loch Modan and Donald Rabonne in Hillsbrad Foothills were never picked for a Fishing trainer waypoint. Fixed.
+</li>
+</ul>
+<h2 id="v0-11-2">0.11.2</h2>
 <h3>Fixed</h3>
 <ul>
 <li><strong>Wrong route in chat while flying:</strong> a waypoint set on a flight path or in combat printed Polestar's route to the waypoint before it. The route is now printed once Polestar has planned the new one.
