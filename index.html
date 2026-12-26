@@ -60,7 +60,7 @@
 			</a>
 		</div>
 		<div class="meta-line">
-			<span>Version 0.13.0</span>
+			<span>Version 0.14.0</span>
 			<span>Free and open source (GPL-3.0)</span>
 			<span>Built for WoW: Forever only</span>
 			<span>No required dependencies</span>
@@ -118,21 +118,21 @@
 		<div class="new-box">
 			<div class="new-text">
 				<p class="eyebrow">Latest release</p>
-				<h2 id="new-title">New in 0.13.0 <span class="badge">CURRENT</span></h2>
-				<p class="new-intro">What's arrived in 0.13.0.</p>
+				<h2 id="new-title">New in 0.14.0 <span class="badge">CURRENT</span></h2>
+				<p class="new-intro">What's arrived in 0.14.0.</p>
 				<ul class="new-list">
-					<li><strong>Every source of a recipe:</strong> a new Sources button on the recipe panel lists every trainer, vendor, quest and drop for a recipe, with its zone and distance. Click one for a waypoint to it. A green check marks what was seen in Forever, a gray ? what comes from older data.</li>
-					<li><strong>Cost or profit in the recipe list:</strong> the new View menu above the recipe list can show what one craft costs, or its profit at the auction house, in place of the number craftable. A recipe item you can buy at auction shows its price in the Sources list.</li>
-					<li><strong>What your queue costs:</strong> a queued recipe's tooltip shows what its crafts cost and the profit from selling them, and the bottom of the Crafting Queue shows the same for the whole queue.</li>
-					<li><strong>Drop chances counted in Forever:</strong> a drop chance now says whether players counted it in Forever, and over how many looted, or whether it is carried over from Classic. Boss drops seen in Forever's dungeons are listed too.</li>
-					<li><strong>Pick your quick buttons:</strong> choose which professions get a quick button, and add a Recipe Search button with its own key.</li>
-					<li><strong>And more:</strong> quests that give a recipe are noted when you hand them in, the two engineering teleporters name who teaches them, unlearned recipes are dimmed in the list, and data for the newest forever-db.</li>
+					<li><strong>Build your own tooltips:</strong> every tooltip the addon writes was rebuilt. The new Layout page under Options, Tooltips shows each kind of tooltip line by line: drag parts to reorder them, add or remove them, or leave one to the detail key.</li>
+					<li><strong>Recipe items say more:</strong> a pattern, plans or formula now says on its tooltip where the recipe comes from and which of your characters know it or could learn it. A new key binding shows a recipe's full Sources list from anywhere.</li>
+					<li><strong>Vendor prices with your discounts:</strong> a vendor price is now what your character pays, with Bartering and the Honored discount taken off. When another character of yours would pay less, the Shopping List and the Buy List confirmation say who.</li>
+					<li><strong>The queue buys when it's cheaper:</strong> a reagent you could craft is queued only when its materials cost less than buying it. Otherwise it goes on the Shopping List.</li>
+					<li><strong>Search by words:</strong> the recipe search finds a recipe with every word you type, in any order, and allows for typos.</li>
+					<li><strong>And more:</strong> Advanced Market Tool 2.9 prices, a Buy List confirmation with icons and check boxes, icons in Recipe Scout, a minimized window that leaves nothing on screen, and vendor materials kept off the auction house.</li>
 				</ul>
 				<a class="btn" href="changelog.html">Read the full changelog</a>
 			</div>
 			<figure class="shot new-shot">
-				<a href="assets/screenshots/whats-new.png" class="zoom"><img src="assets/screenshots/whats-new.png" alt="The What's New window in game for version 0.13.0: Every Source of a Recipe, Cost or Profit in the Recipe List, What Your Queue Costs, Drop Chances Counted in Forever, Pick Your Quick Buttons, and more." width="880" height="885" loading="lazy"></a>
-				<figcaption>0.13.0's What's New: recipe sources, cost and profit, and more</figcaption>
+				<a href="assets/screenshots/whats-new.png" class="zoom"><img src="assets/screenshots/whats-new.png" alt="The What's New window in game for version 0.14.0: Build Your Own Tooltips, Recipe Items Say More, Vendor Prices With Your Discounts, The Queue Buys When It's Cheaper, Search by Words, and more." width="881" height="884" loading="lazy"></a>
+				<figcaption>0.14.0's What's New: the tooltip builder, vendor discounts, and more</figcaption>
 			</figure>
 		</div>
 	</div>
@@ -232,7 +232,7 @@
 					<p>Across professions, and craft it in one go.</p>
 					<ul>
 						<li>Queue any recipe with its own amount, then click <strong>Craft Queue</strong>. Between recipes, a click on the game world crafts the next one.</li>
-						<li><strong>Sub-crafts first:</strong> reagents you can make yourself are queued ahead of the recipe, sized to what you're short of. Short on materials? It holds back the early steps so the final crafts aren't starved. What your alts already hold is used before anything is crafted.</li>
+						<li><strong>Sub-crafts first:</strong> reagents you can make yourself are queued ahead of the recipe, sized to what you're short of, when making them costs less than buying them. Short on materials? It holds back the early steps so the final crafts aren't starved. What your alts already hold is used before anything is crafted.</li>
 						<li><strong>Skill ups ahead:</strong> every row shows its skill up color, chance and how many points its crafts should give, worked out as your skill rises, and the status line shows where the queue takes each profession.</li>
 						<li><strong>At a glance:</strong> rows are marked red when something is missing, blue when it's in the bank, and pink when it's waiting in the mailbox.</li>
 						<li><strong>Plan for your alts:</strong> edit another character's queue from the character picker. When another character is making a missing reagent, the queue names them.</li>
@@ -244,6 +244,7 @@
 						<li>Fills itself from your queues and follows them as they change, shared by your characters of the same faction (or one list per character).</li>
 						<li>Needed, owned, from alts and still to buy, a click to search the auction house, and plain-text export.</li>
 						<li><strong>Buy List:</strong> at a vendor, one button buys what the list still needs from them, after showing you the items and the total.</li>
+						<li><strong>Vendor prices you really pay:</strong> Bartering and the Honored discount are taken off, and the list says when another character of yours would pay less.</li>
 						<li><strong>Your alts' queues work together:</strong> when one character queues bolts, the shared list drops them and lists the cloth instead. <strong>Queue Needed</strong> queues exactly the crafts that make what's missing.</li>
 						<li><strong>On your tooltips:</strong> items say <strong>On Shopping List</strong>, <strong>Needed by Crafting Queues</strong> and <strong>Still to Buy</strong>, which of your characters' queues are making them, and what a raw material such as ore crafts into.</li>
 						<li><strong>With Auctionator:</strong> unit prices, costs, an estimated total and how old the prices are, with Auctionator's own shopping list kept in sync.</li>
@@ -395,7 +396,7 @@
 						<li><strong>Recipe Search:</strong> any recipe in the game, by name or by reagent, and which of your characters know it.</li>
 						<li><strong>Skill Up Route:</strong> your leveling route, worked out for your character, step by step.</li>
 						<li><strong>Tidy windows:</strong> side windows share a row of buttons, dock beside the main window (or the mailbox or bank), snap into line when you drag them, and always stay on screen. With six or more footer cells, the footer takes two rows.</li>
-						<li><strong>Minimize:</strong> shrink the main window to a small bar and bring it back, side windows and all, with one click. Escape and combat minimize it too.</li>
+						<li><strong>Minimize:</strong> hide the main window and bring it back, side windows and all, with one key. Escape and combat minimize it too, and it can leave a small bar or come back by itself after a fight.</li>
 					</ul>
 				</div>
 			</div>
@@ -414,7 +415,7 @@
 			<article class="feature">
 				<h3>Tooltips your way</h3>
 				<ul>
-					<li>Everything the addon adds to tooltips is under <strong>Options, Tooltips</strong>: each line on or off, the detail key, spacing, and the order of the blocks (drag them).</li>
+					<li>Everything the addon adds to tooltips is under <strong>Options, Tooltips</strong>. The <strong>Layout</strong> page builds each kind of tooltip line by line: drag parts into any order, add or remove them, or leave one to the detail key.</li>
 					<li>A live preview beside the options shows the result as you change it.</li>
 					<li>The recipe tooltip can dock left or right of the main window, or show only while the detail key is held.</li>
 				</ul>
